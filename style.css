@@ -16,3 +16,16 @@ footer .brand-official img{width:185px}
   footer .brand-official img{width:160px}
   .universe-mark img{max-width:300px}
 }
+
+/* El frasco es ilustrativo: cubrimos su antiguo sello con el logo oficial, sin alterar la foto fuente. */
+.bottle-wrap.cylindrical::after{
+  content:"";position:absolute;z-index:5;pointer-events:none;left:50%;top:44%;
+  width:24%;height:18%;transform:translate(-50%,-50%);border-radius:50%;
+  background:#faf9f3 url("assets/logo-oficial.svg") center/71% auto no-repeat
+}
+.product-art::after{
+  content:"";position:absolute;z-index:2;pointer-events:none;left:50%;top:45%;
+  bottom:auto;width:clamp(36px,4.5vw,54px);height:auto;aspect-ratio:0.9;
+  transform:translate(-50%,-50%);border-radius:50%;filter:none;box-shadow:none;
+  background:#faf9f3 url("assets/logo-oficial.svg") center/78% auto no-repeat
+}
