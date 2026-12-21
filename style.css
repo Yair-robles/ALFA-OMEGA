@@ -29,3 +29,63 @@ footer .brand-official img{width:185px}
   transform:translate(-50%,-50%);border-radius:50%;filter:none;box-shadow:none;
   background:#faf9f3 url("assets/logo-oficial.svg") center/78% auto no-repeat
 }
+
+/* AJUSTE DEFINITIVO CABECERA LOGO OFICIAL 2026-12-21 */
+/* El logo completo (monograma + nombre + lema) debe caber dentro de la cabecera. */
+header {
+  height: 126px;
+  min-height: 126px;
+  padding: 10px 5%;
+  gap: 24px;
+  overflow: hidden;
+}
+header .brand-official {
+  display: flex;
+  flex: 0 1 160px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  min-width: 0;
+  max-width: 160px;
+  line-height: 0;
+}
+header .brand-official img {
+  display: block;
+  width: 145px;
+  max-width: 100%;
+  height: auto;
+  max-height: 105px;
+  object-fit: contain;
+  object-position: left center;
+}
+header .nav-catalog {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+@media (max-width: 650px) {
+  header {
+    height: 116px;
+    min-height: 116px;
+    padding: 10px 5%;
+    gap: 12px;
+  }
+  header .brand-official {
+    flex: 0 1 146px;
+    max-width: 146px;
+  }
+  header .brand-official img {
+    width: 132px;
+    max-width: 100%;
+    height: auto;
+    max-height: 94px;
+  }
+  header .nav-catalog {
+    font-size: 9px;
+    letter-spacing: 0;
+    padding: 8px 0;
+  }
+}
+@media (max-width: 360px) {
+  header .brand-official { flex-basis: 132px; max-width: 132px; }
+  header .brand-official img { width: 119px; max-height: 88px; }
+}
